@@ -5,3 +5,7 @@ We walk onto the stage this day 12/4/2019. The mountain before us is high and tr
 
 Standby for details...
 
+Blockchain Launch x11 POW/Masternode
+
+December 6, 2019  2AM UTC time
+
