@@ -10,14 +10,14 @@ Blockchain Launch x11 POW/Masternode
 December 6, 2019  2AM UTC time
 
 Specs:
-Premine amount-10,000 0.49% of total supply.
-Superblock reward-10%
-Masternode reward-85%
-Masternode amount-420 
-Masternode confirmations-15 blocks
-Coinbase maturity-20 
-Target spacing-5 minutes
-Target timespan-10 minutes
-Block reward-1 
+* Premine amount-10,000 0.49% of total supply.
+* Superblock reward-10%
+* Masternode reward-85%
+* Masternode amount-420 
+* Masternode confirmations-15 blocks
+* Coinbase maturity-20 
+* Target spacing-5 minutes
+* Target timespan-10 minutes
+* Block reward-1 
 
 
